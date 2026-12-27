@@ -67,7 +67,7 @@ cls
 set "choice="
 
 echo ============================================================================================================
-echo                               WINDOWS REPAIR TOOLKIT  v0.5.2
+echo                                    WINDOWS REPAIR TOOLKIT  v0.5.2
 echo ============================================================================================================
 echo.
 echo.
@@ -750,7 +750,7 @@ cls
 echo.
 echo        VRETTOS.COMPUTERS WINDOWS REPAIR TOOLKIT
 echo.
-echo                    Thank you for using v 0.5.2
+echo               Thank you for using v 0.5.2
 echo.
 timeout.exe /t 2 /nobreak >nul
 exit /b
